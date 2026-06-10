@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Tactile Lockbox Body shadow -->
+    <path
+        android:fillColor="#3A2C17"
+        android:pathData="M26,36h56a4,4 0 0,1 4,4v36a4,4 0 0,1 -4,4H26a4,4 0 0,1 -4,-4V40a4,4 0 0,1 4,-4z" />
+
+    <!-- Tactile Lockbox Gold Chest Frame -->
+    <path
+        android:fillColor="#C9A233"
+        android:pathData="M28,34h52a4,4 0 0,1 4,4v36a4,4 0 0,1 -4,4H28a4,4 0 0,1 -4,-4V38a4,4 0 0,1 4,-4z" />
+
+    <!-- Wooden/Inset Front Plate -->
+    <path
+        android:fillColor="#5A311D"
+        android:pathData="M32,42h44v24H32z" />
+
+    <!-- Gold Center Lock Plaque -->
+    <path
+        android:fillColor="#E0B53D"
+        android:pathData="M48,48h12v14H48z" />
+
+    <!-- Lock Keyhole Cylinder -->
+    <path
+        android:fillColor="#150A04"
+        android:pathData="M54,52m-3,0a3,3 0 1,1 6,0a3,3 0 1,1 -6,0 M52,54h4l-1,5h-2z" />
+
+    <!-- Coin Slot at the top of the box -->
+    <path
+        android:fillColor="#150A04"
+        android:pathData="M44,30h20v4H44z" />
+
+    <!-- Slot Gold Rim highlight -->
+    <path
+        android:fillColor="#E0B53D"
+        android:pathData="M44,28h20v2H44z" />
+</vector>

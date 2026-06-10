@@ -1,0 +1,6 @@
+{
+  "name": "Sparbox Pro",
+  "description": "Premium Sparbox Pro savings challenge app with smart daily caps, streaks, automated suggestions, and backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
